@@ -66,7 +66,7 @@ ninja.data = [{
           title: 'I will be joining KLA in Ann Arbor, MI as an algorithm engineering...',
           description: "",
           section: "News",},{id: "news-obtained-an-m-s-in-electrical-and-computer-engineering-from-uw-madison",
-          title: 'Obtained an M.S. in Electrical and Computer Engineering from UW-Madison',
+          title: 'Obtained an M.S. in Electrical and Computer Engineering from UW-Madison.',
           description: "",
           section: "News",},{id: "projects-project-1",
           title: 'project 1',
