@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Obtained an M.S. in Electrical and Computer Engineering from UW-Madison
+Obtained an M.S. in Electrical and Computer Engineering from UW-Madison.
